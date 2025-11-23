@@ -1,0 +1,38 @@
+body {
+  background-color: sandybrown;
+  text-align: center;
+}
+table {
+  margin: auto;
+  column-span: none;
+  border-collapse: collapse;
+}
+h1 {
+  color: rgb(252, 252, 8);
+  font-size: 40px;
+  margin-bottom: 25px;
+  font-family: sans-serif;
+}
+h5 {
+  color: purple;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+h3 {
+  color: green;
+  font-family: sans-serif;
+}
+th,
+td {
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border: 2px solid green;
+  font-family: sans-serif;
+}
+th {
+  background-color: yellowgreen;
+  font-family: sans-serif;
+}
